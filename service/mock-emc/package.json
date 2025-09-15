@@ -1,0 +1,19 @@
+{
+  "name": "mock-emc",
+  "version": "1.0.0",
+  "description": "Silly mock of AWS EMC",
+  "main": "index.js",
+  "scripts": {
+    "build": "docker image rm mock-emc; docker build -t mock-emc .",
+    "format": "standard --fix"
+  },
+  "author": "solo1h",
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "standard": "^17.1.2"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

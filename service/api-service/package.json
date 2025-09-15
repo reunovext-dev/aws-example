@@ -1,0 +1,32 @@
+{
+  "name": "api-service",
+  "version": "1.0.0",
+  "description": "Upload API for Async Video Processing Service",
+  "main": "index.js",
+  "scripts": {
+    "build": "npm run build:ts && npm run build:docker",
+    "build:ts": "tsc",
+    "build:docker": "docker image rm api-service; docker build -t api-service .",
+    "test": "jest",
+    "format": "prettier -w ."
+  },
+  "author": "solo1h",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^22.0.0",
+    "@types/pg": "^8.15.5",
+    "prettier": "^3.6.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.890.0",
+    "@aws-sdk/s3-request-presigner": "^3.890.0",
+    "express": "^5.1.0",
+    "pg": "^8.16.3",
+    "postgres-migrations": "^5.3.0",
+    "uuid": "^11.0.0",
+    "winston": "^3.17.0"
+  }
+}

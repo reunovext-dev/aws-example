@@ -56,10 +56,6 @@ Resources:
         RestrictPublicBuckets: true
       VersioningConfiguration:
         Status: Suspended
-      BucketEncryption:
-        ServerSideEncryptionConfiguration:
-          - ServerSideEncryptionByDefault:
-              SSEAlgorithm: AES256
       NotificationConfiguration:
         EventBridgeConfiguration:
           EventBridgeEnabled: true
@@ -518,7 +514,6 @@ Resources:
                   - "rds:DescribeDBInstances"
                   - "rds:DescribeDBClusters"
                 Resource: "*"
-                #  !GetAtt RDSInstance.DBInstanceArn
 
   ECSLogGroup:
     Type: "AWS::Logs::LogGroup"
